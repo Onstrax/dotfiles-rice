@@ -2,16 +2,16 @@
 -- Reglas personales de workspaces
 -- ==========================================
 
--- Vesktop: quitar la etiqueta que lo envía
+-- Discord: quitar la etiqueta que lo envía
 -- al workspace especial de comunicación.
 hl.window_rule({
-    match = { class = "^vesktop$" },
+    match = { class = "^discord$" },
     tag = "-communication_app",
 })
 
--- Vesktop: abrir en workspace normal 3.
+-- Discord: abrir en workspace normal 3.
 hl.window_rule({
-    match = { class = "^vesktop$" },
+    match = { class = "^discord$" },
     workspace = "3 silent",
 })
 

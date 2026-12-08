@@ -55,11 +55,11 @@ hl.bind(
 -- Aplicaciones personales recuperadas
 -- ==========================================
 
--- Vesktop
+-- Discord oficial
 hl.bind(
     "SUPER + D",
     hl.dsp.exec_cmd(
-        "~/.config/caelestia/scripts/focus_or_launch.sh '^vesktop$' vesktop"
+        "~/.config/caelestia/scripts/focus_or_launch.sh '^discord$' discord"
     )
 )
 

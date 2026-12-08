@@ -33,7 +33,7 @@ launch 'foot.*foot-init' foot --title foot-init
 launch '[/ ]dolphin([ ]|$)' dolphin
 
 # Workspace 3
-launch '/vesktop/app.asar' vesktop
+launch '/discord/app-[^/]+/Discord([ ]|$)' discord
 launch '(^|/)whatsie([ ]|$)' whatsie
 
 # Workspace 5
